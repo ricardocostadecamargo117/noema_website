@@ -4,6 +4,7 @@
 <!-- CABEÇALHO -->
 <header class="main-header">
   <a href="/" class="logo">noema.</a>
+  <%= render "shared/download_menu" %>
 
   <nav class="navigation">
     <a href="#sobre">Sobre</a>
@@ -99,9 +100,44 @@
     </div>
   </section>
 
-  <!-- DOWNLOAD -->
-  
+<!-- DEMONSTRAÇÃO DO APLICATIVO -->
+<section class="section screenshots" id="demonstracao">
+  <span class="eyebrow">CONHEÇA O APLICATIVO</span>
 
+  <h2>Seu conhecimento em um só lugar.</h2>
+
+  <p class="screenshots-description">
+    Explore suas ideias, organize seus estudos e acompanhe
+    sua evolução com as ferramentas do Noema.
+  </p>
+
+  <div class="screenshots-grid">
+
+    <article class="screenshot-card">
+      <%= image_tag "screenshots/selecao-grafos.png",
+          alt: "Tela de seleção de grafos do Noema" %>
+      <h3>Organize seus conhecimentos</h3>
+      <p>Crie e gerencie seus grafos de conhecimento.</p>
+    </article>
+
+    <article class="screenshot-card">
+      <%= image_tag "screenshots/grafos.png",
+          alt: "Visualização de um grafo de conhecimento" %>
+      <h3>Conecte ideias</h3>
+      <p>Visualize conceitos e suas relações em mapas interativos.</p>
+    </article>
+
+    <article class="screenshot-card">
+      <%= image_tag "screenshots/painel.png",
+          alt: "Painel de aprendizagem do Noema" %>
+      <h3>Acompanhe sua evolução</h3>
+      <p>Visualize seu progresso e acompanhe seus estudos.</p>
+    </article>
+
+  </div>
+</section>  
+
+<!-- DOWNLOAD -->
 <section class="download-section" id="download">
   <span class="eyebrow">COMECE SUA JORNADA</span>
 
@@ -113,40 +149,7 @@
   </p>
 
   <div class="platform-grid">
-
-    <article class="platform-card">
-      <div class="platform-icon">⊞</div>
-      <span class="platform-label">WINDOWS</span>
-      <h3>Noema para Windows</h3>
-      <p>Aplicativo desktop para seus estudos.</p>
-      <span class="platform-status">Disponibilização em breve</span>
-      <button class="button-primary" disabled>
-        Download indisponível
-      </button>
-    </article>
-
-    <article class="platform-card">
-      <div class="platform-icon">⌘</div>
-      <span class="platform-label">LINUX</span>
-      <h3>Noema para Linux</h3>
-      <p>Uma experiência de aprendizado no Linux.</p>
-      <span class="platform-status">Disponibilização futura</span>
-      <button class="button-primary" disabled>
-        Download indisponível
-      </button>
-    </article>
-
-    <article class="platform-card">
-      <div class="platform-icon">▯</div>
-      <span class="platform-label">iOS</span>
-      <h3>Noema para iOS</h3>
-      <p>Leve seus estudos para dispositivos móveis.</p>
-      <span class="platform-status">Disponibilização futura</span>
-      <button class="button-primary" disabled>
-        Download indisponível
-      </button>
-    </article>
-
+    <%= render "shared/download_menu" %>
   </div>
 </section>
 

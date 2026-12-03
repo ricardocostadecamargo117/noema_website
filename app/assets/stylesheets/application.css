@@ -601,3 +601,189 @@ a {
 .footer .logo img {
   width: 46px;
 }
+
+
+.download-menu {
+  position: relative;
+  display: inline-block;
+  z-index: 20;
+}
+
+.download-dropdown {
+  position: relative;
+}
+
+.download-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.download-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.dropdown-arrow {
+  transition: transform 0.2s ease;
+}
+
+.download-dropdown[open] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.download-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 240px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #eae8ef;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  z-index: 30;
+}
+
+.download-options a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  color: #252536;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.download-options a:hover {
+  background: #f3f0ff;
+}
+
+.download-options a span {
+  color: #7665d8;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.download-divider {
+  padding: 12px 12px 6px;
+  color: #777486;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-top: 1px solid #eae8ef;
+  margin-top: 6px;
+}
+
+.download-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.download-menu-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 32px;
+}
+
+/* Centralização do menu de download na seção */
+.download-section .platform-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.download-section .download-menu {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.download-section .download-dropdown {
+  position: relative;
+}
+
+/* Centraliza a lista em relação ao botão */
+.download-section .download-options {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* DEMONSTRAÇÃO DO APLICATIVO */
+
+.screenshots {
+  text-align: center;
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.screenshots-description {
+  max-width: 620px;
+  margin: 20px auto 65px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.screenshot-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.screenshot-card:first-child {
+  grid-column: 1 / -1;
+}
+
+.screenshot-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+}
+
+.screenshot-card h3 {
+  margin: 22px 22px 8px;
+}
+
+.screenshot-card p {
+  margin: 0 22px 24px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .screenshots-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .screenshot-card:first-child {
+    grid-column: auto;
+  }
+
+  .screenshots {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+}
